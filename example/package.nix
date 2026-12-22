@@ -1,6 +1,6 @@
 { buildSoupaultSite }:
 buildSoupaultSite {
-  name = "example-site";
+  name = "example";
   src = ./src;
   config = {
   };

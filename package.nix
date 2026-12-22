@@ -5,10 +5,10 @@
   soupault,
 }:
 rec {
-  buildSoupaultSite = callPackage ./soupault-nix { };
+  buildSoupaultSite = callPackage ./src { };
   default = buildSoupaultSite;
 
   docs = nixosOptionsDoc {
-    options = lib.evalModules { modules = [ (import ./soupault-nix/module.nix soupault) ]; };
+    options = lib.evalModules { modules = [ (import ./src/module.nix soupault) ]; };
   };
 }

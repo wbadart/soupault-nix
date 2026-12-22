@@ -8,7 +8,7 @@ Build [Soupault] sites with [Nix].
 ```nix
 let
   inherit
-    (import (builtins.fetchGit "https://github.com/wbadart/soupault-nix") { })
+    (import (fetchGit "https://github.com/wbadart/soupault-nix") { })
     buildSoupaultSite;
 in
 buildSoupaultSite {
@@ -47,7 +47,10 @@ outputs =
 </details>
 
 The `config` attribute is a module corresponding to [`soupault.toml`][config]. See
-[`./options.md`][opts] for details.
+[`./docs/options.md`][opts] for details. See also [`./example`][ex], especially
+[`./example/package.nix`][ex-pkg] for a working example site.
 
 [config]: https://soupault.net/reference-manual/#basic-configuration
-[opts]: ./options.md
+[opts]: ./docs/options.md
+[ex]: ./example
+[ex-pkg]: ./example/package.nix
