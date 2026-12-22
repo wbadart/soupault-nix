@@ -16,10 +16,11 @@ rec {
 
   fmt = treefmt-nix.mkWrapper pkgs {
     programs.just.enable = true;
-    programs.mdformat.enable = true;
-    programs.nixfmt = {
+    programs.nixfmt.enable = true;
+
+    programs.mdformat = {
       enable = true;
-      excludes = [ "docs" ];
+      excludes = [ "docs/*.md" ];
     };
   };
 }
