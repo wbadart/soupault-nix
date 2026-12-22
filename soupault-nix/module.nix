@@ -1,9 +1,10 @@
+soupault:
 { lib, ... }:
 let
   inherit (lib) mkOption types;
   inherit (import ./lib.nix { inherit lib; }) after before step typeOf;
 
-  source = builtins.readFile ../vendor/soupault/src/project_init.ml;
+  source = builtins.readFile "${soupault.src}/src/project_init.ml";
   template = before "|}" (after "let make_default_config settings = Printf.sprintf {|" source);
 
   # Fill the three "%s" placeholders, in order.

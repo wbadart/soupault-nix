@@ -6,7 +6,7 @@ in
 }:
 pkgs.mkShellNoCC {
   packages = with pkgs; [
-    (callPackage ./vendor/soupault/package.nix { })
     npins
+    soupault
   ];
 }

@@ -14,7 +14,7 @@ lib.customisation.extendMkDerivation {
     let
       soupaultEval = lib.evalModules {
         modules = [
-          ./module.nix
+          (import ./module.nix soupault)
           prev.config
         ];
       };

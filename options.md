@@ -88,9 +88,6 @@ attribute set of string
 { }
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings
@@ -112,9 +109,6 @@ open submodule of attribute set of anything
 { }
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.build_dir
@@ -135,9 +129,6 @@ string
 ```nix
 "build"
 ```
-
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
 
 
 
@@ -163,9 +154,6 @@ string
 ".soupault-cache"
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.caching
@@ -190,9 +178,6 @@ boolean
 true
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.clean_urls
@@ -215,9 +200,6 @@ boolean
 ```nix
 true
 ```
-
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
 
 
 
@@ -242,9 +224,6 @@ string
 "html"
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.debug
@@ -265,9 +244,6 @@ boolean
 ```nix
 false
 ```
-
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
 
 
 
@@ -290,9 +266,6 @@ string
 ```nix
 "append_child"
 ```
-
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
 
 
 
@@ -317,9 +290,6 @@ string
 "body"
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.default_extension
@@ -340,9 +310,6 @@ string
 ```nix
 "html"
 ```
-
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
 
 
 
@@ -366,9 +333,6 @@ string
 "templates/main.html"
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.doctype
@@ -390,9 +354,6 @@ string
 ```nix
 "<!DOCTYPE html>"
 ```
-
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
 
 
 
@@ -421,9 +382,6 @@ boolean
 true
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.ignore_extensions
@@ -447,9 +405,6 @@ list of string
 ]
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.keep_doctype
@@ -470,9 +425,6 @@ boolean
 ```nix
 true
 ```
-
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
 
 
 
@@ -498,9 +450,6 @@ list of string
   "htm"
 ]
 ```
-
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
 
 
 
@@ -528,9 +477,6 @@ list of string
 ]
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.markdown_math_delimiters_html
@@ -555,9 +501,6 @@ boolean
 false
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.markdown_smart_apostrophe
@@ -578,9 +521,6 @@ boolean
 ```nix
 true
 ```
-
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
 
 
 
@@ -603,9 +543,6 @@ boolean
 true
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.markdown_smart_ellipsis
@@ -627,9 +564,6 @@ boolean
 true
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.markdown_smart_punctuation
@@ -650,9 +584,6 @@ boolean
 ```nix
 true
 ```
-
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
 
 
 
@@ -678,9 +609,6 @@ boolean
 true
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.markdown_strict_commonmark
@@ -703,9 +631,6 @@ boolean
 false
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.page_character_encoding
@@ -727,9 +652,6 @@ string
 ```nix
 "utf-8"
 ```
-
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
 
 
 
@@ -762,9 +684,6 @@ list of string
 ]
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.plugin_dirs
@@ -791,9 +710,6 @@ list of string
 ]
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.plugin_discovery
@@ -818,9 +734,6 @@ boolean
 true
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.pretty_print_html
@@ -843,9 +756,6 @@ boolean
 true
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.site_dir
@@ -866,9 +776,6 @@ string
 ```nix
 "site"
 ```
-
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
 
 
 
@@ -892,9 +799,6 @@ null or string
 null
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.soupault_version
@@ -917,9 +821,6 @@ string
 "5.3.0"
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## settings\.verbose
@@ -941,9 +842,6 @@ boolean
 true
 ```
 
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
-
 
 
 ## widgets
@@ -964,8 +862,5 @@ attribute set of attribute set of anything
 ```nix
 { }
 ```
-
-*Declared by:*
- - [/Users/will/Documents/Projects/soupault\.nix/soupault-nix/module\.nix](file:///Users/will/Documents/Projects/soupault.nix/soupault-nix/module.nix)
 
 
