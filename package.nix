@@ -5,7 +5,7 @@
   soupault,
 }:
 rec {
-  buildSoupaultSite = callPackage ./soupault-nix;
+  buildSoupaultSite = callPackage ./soupault-nix { };
   default = buildSoupaultSite;
 
   docs = nixosOptionsDoc {
