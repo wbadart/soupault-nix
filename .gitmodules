@@ -1,3 +1,3 @@
 [submodule "vendor/soupault"]
 	path = vendor/soupault
-	url = git@github.com:wbadart/soupault.git
+	url = https://github.com/wbadart/soupault.git
