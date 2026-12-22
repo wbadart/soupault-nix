@@ -6,6 +6,19 @@
       "artifact": "nixexprs.tar.xz",
       "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1144026.1e69be93f906/nixexprs.tar.xz",
       "hash": "sha256-TqYGLvvevR9E1EF4SG3Juq2yTNZ3bhzbSDR5BchNoX4="
+    },
+    "treefmt-nix": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "numtide",
+        "repo": "treefmt-nix"
+      },
+      "branch": "main",
+      "submodules": false,
+      "revision": "a6b1779a5e91ce6f4533c1dba3317c5f2d71510a",
+      "url": "https://github.com/numtide/treefmt-nix/archive/a6b1779a5e91ce6f4533c1dba3317c5f2d71510a.tar.gz",
+      "hash": "sha256-2Q/NnIZQfZPvRPTXRUA0+3CCPJ8MvgqtYmSM3Q+wz0s="
     }
   },
   "version": 8

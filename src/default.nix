@@ -1,9 +1,9 @@
 {
   lib,
-  stdenvNoCC,
-  symlinkJoin,
   runCommand,
   soupault,
+  stdenvNoCC,
+  symlinkJoin,
   writers,
 }:
 lib.customisation.extendMkDerivation {

@@ -2,9 +2,6 @@
 
 Build [Soupault] sites with [Nix].
 
-[Soupault]: https://soupault.net/
-[Nix]: https://nixos.org/
-
 ```nix
 let
   inherit
@@ -44,6 +41,7 @@ outputs =
     };
   }
 ```
+
 </details>
 
 The `config` attribute is a module corresponding to [`soupault.toml`][config]. See
@@ -51,6 +49,8 @@ The `config` attribute is a module corresponding to [`soupault.toml`][config]. S
 [`./example/package.nix`][ex-pkg] for a working example site.
 
 [config]: https://soupault.net/reference-manual/#basic-configuration
-[opts]: ./docs/options.md
 [ex]: ./example
 [ex-pkg]: ./example/package.nix
+[nix]: https://nixos.org/
+[opts]: ./docs/options.md
+[soupault]: https://soupault.net/
