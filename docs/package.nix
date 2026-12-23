@@ -2,6 +2,7 @@
   buildSoupaultSite,
   lib,
   nixosOptionsDoc,
+  python314Packages,
   runCommand,
   soupault,
 }:
@@ -9,6 +10,7 @@ let
   options = nixosOptionsDoc {
     options = lib.evalModules { modules = [ (import ../src/module.nix soupault) ]; };
   };
+  pygments = lib.getExe python314Packages.pygments;
 in
 buildSoupaultSite {
   name = "soupault-nix-docs";
@@ -16,6 +18,7 @@ buildSoupaultSite {
     mkdir "$out"
     cp ${../README.md} "$out/index.md"
     cp ${options.optionsCommonMark} "$out/options.md"
+    ${pygments} -S default -f html > "$out/highlight.css"
   '';
   config = {
     settings = {
@@ -23,12 +26,16 @@ buildSoupaultSite {
       default_content_selector = "main";
       default_template_file = ./template.html;
       markdown_smart_punctuation = false;
-      verbose = true;
     };
     widgets.absolute = {
       widget = "absolute_links";
       prefix = "https://github.com/wbadart/soupault-nix/tree/main";
       exclude_target_regex = "^/soupault-nix/";
+    };
+    widgets.highlight = {
+      widget = "preprocess_element";
+      selector = ''*[class^="language-"]'';
+      command = ''${pygments} -f html -O nowrap -l "''${ATTR_CLASS#language-}"'';
     };
   };
 }
