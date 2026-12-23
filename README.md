@@ -75,11 +75,11 @@ have [kept me off][blog] Soupault in the past:
 1. the (non-)programmability/modularity of TOML, and
 1. wrangling the external programs Soupault is designed to orchestrate.
 
-The `config` argument to `buildSoupaultSite` is a module (see [`./docs/options.md`][opts],
-and the [_"Basic configuration"_ section][config] of the Soupault manual), meaning that
-besides being a real program with the full power of the [Nix expression language] behind
-it, it can be decomposed into specific areas of concern, and tap directly into nixpkgs as
-needed, e.g.:
+The `config` argument to `buildSoupaultSite` is a module (see [the options
+reference][opts] and the [_"Basic configuration"_ section][config] of the Soupault
+manual). This means that besides being a real program with the full power of the [Nix
+expression language] behind it, your site config can be decomposed into specific areas of
+concern, and tap directly into nixpkgs as needed, e.g.:
 
 ```nix
 buildSoupaultSite {
@@ -95,15 +95,13 @@ buildSoupaultSite {
 }
 ```
 
-See also [`./example`][ex], especially [`./example/package.nix`][ex-pkg] for a working
-example site.
+See [`./docs/`](/docs) (esp. [`./docs/package.nix`](/docs/package.nix)) for a working
+example.
 
 [blog]: https://willbadart.com/posts/2025-11-05-astro/
 [config]: https://soupault.net/reference-manual/#basic-configuration
-[ex]: /example
-[ex-pkg]: /example/package.nix
 [nix]: https://nixos.org/
 [nix expression language]: https://nix.dev/manual/nix/2.35/language/index.html
 [nix modules]: https://nix.dev/tutorials/module-system/
-[opts]: /docs/options.md
+[opts]: https://wbadart.github.io/soupault-nix/options/
 [soupault]: https://soupault.net/

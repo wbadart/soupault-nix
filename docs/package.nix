@@ -10,7 +10,7 @@ let
     options = lib.evalModules { modules = [ (import ../src/module.nix soupault) ]; };
   };
 in
-buildSoupaultSite (self: {
+buildSoupaultSite {
   name = "soupault-nix-docs";
   src = runCommand "soupault-nix-docs-source" { } ''
     mkdir "$out"
@@ -31,4 +31,4 @@ buildSoupaultSite (self: {
       exclude_target_regex = "^/soupault-nix/";
     };
   };
-})
+}

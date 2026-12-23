@@ -3,14 +3,15 @@
   pkgs,
   treefmt-nix,
 }:
-rec {
+let
   buildSoupaultSite = callPackage ./src { };
-  default = buildSoupaultSite;
+in
+{
+  inherit buildSoupaultSite;
 
   docs = callPackage ./docs/package.nix {
     inherit buildSoupaultSite;
   };
-
   fmt = treefmt-nix.mkWrapper pkgs {
     programs.just.enable = true;
     programs.nixfmt.enable = true;
