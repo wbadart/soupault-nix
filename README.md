@@ -16,7 +16,7 @@ buildSoupaultSite {
 ```
 
 <details>
-<summary>With `npins`<summary>
+<summary>With `npins`</summary>
 
 ```shell
 npins add github wbadart soupault-nix --branch main
