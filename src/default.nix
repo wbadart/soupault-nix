@@ -38,6 +38,7 @@ lib.customisation.extendMkDerivation {
       nativeBuildInputs = [ soupault ];
       buildPhase = ''
         soupault
+        cat ${soupaultCfg.settings.build_dir}/index.html
       '';
       installPhase = ''
         mv ${soupaultCfg.settings.build_dir} "$out"

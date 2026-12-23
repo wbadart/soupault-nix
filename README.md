@@ -76,7 +76,7 @@ have [kept me off][blog] Soupault in the past:
 1. wrangling the external programs Soupault is designed to orchestrate.
 
 The `config` argument to `buildSoupaultSite` is a module (see [`./docs/options.md`][opts],
-and the "Basic configuration" [section][config] of the Soupault manual), meaning that
+and the [_"Basic configuration"_ section][config] of the Soupault manual), meaning that
 besides being a real program with the full power of the [Nix expression language] behind
 it, it can be decomposed into specific areas of concern, and tap directly into nixpkgs as
 needed, e.g.:
@@ -100,10 +100,10 @@ example site.
 
 [blog]: https://willbadart.com/posts/2025-11-05-astro/
 [config]: https://soupault.net/reference-manual/#basic-configuration
-[ex]: ./example
-[ex-pkg]: ./example/package.nix
+[ex]: /example
+[ex-pkg]: /example/package.nix
 [nix]: https://nixos.org/
 [nix expression language]: https://nix.dev/manual/nix/2.35/language/index.html
 [nix modules]: https://nix.dev/tutorials/module-system/
-[opts]: ./docs/options.md
+[opts]: /docs/options.md
 [soupault]: https://soupault.net/

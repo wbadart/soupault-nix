@@ -42,7 +42,7 @@ let
     else if builtins.isInt v then
       types.int
     else if builtins.isString v then
-      types.str
+      types.either types.str types.path
     else if builtins.isList v then
       types.listOf (typeOf (builtins.head v))
     else
