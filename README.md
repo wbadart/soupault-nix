@@ -11,16 +11,14 @@ in
 buildSoupaultSite {
   name = "my-site";
   src = ./.;
-  config = {
-    # ...
-  };
+  # config = { ... };
 }
 ```
 
 <details>
-<summary> Or with Flakes:</summary>
+<summary>With Flakes</summary>
 
-Roughly:
+<p>Roughly:</p>
 
 ```nix
 inputs.soupault-nix = {
@@ -44,13 +42,40 @@ outputs =
 
 </details>
 
-The `config` attribute is a module corresponding to [`soupault.toml`][config]. See
-[`./docs/options.md`][opts] for details. See also [`./example`][ex], especially
-[`./example/package.nix`][ex-pkg] for a working example site.
+I made this because Nix, and specifically [Nix modules], nullify two pain points that have
+[kept me off][blog] Soupault in the past:
 
+1. the (non-)programmability/modularity of TOML, and
+1. wrangling the external programs Soupault is designed to orchestrate.
+
+The `config` argument to `buildSoupaultSite` is a module (see ./docs/options.md, and the
+"Basic configuration" [section][config] of the Soupault manual), meaning that besides
+being a real program with the full power of the [Nix expression language] behind it, it
+can be decomposed into specific areas of concern, and tap directly into nixpkgs as needed,
+e.g.:
+
+```nix
+buildSoupaultSite {
+  name = "my-site";
+  src = ./.;
+  config = { lib, pkgs, ... }: {
+    imports = [
+      ./math-rendering.nix
+    ];
+    preprocessors.md = lib.getExe pkgs.cmark;
+    settings.verbose = true;
+  };
+}
+```
+
+See also [`./example`][ex], especially [`./example/package.nix`][ex-pkg] for a working
+example site.
+
+[blog]: https://willbadart.com/posts/2025-11-05-astro/
 [config]: https://soupault.net/reference-manual/#basic-configuration
 [ex]: ./example
 [ex-pkg]: ./example/package.nix
 [nix]: https://nixos.org/
-[opts]: ./docs/options.md
+[nix expression language]: https://nix.dev/manual/nix/2.35/language/index.html
+[nix modules]: https://nix.dev/tutorials/module-system/
 [soupault]: https://soupault.net/

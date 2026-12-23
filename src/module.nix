@@ -16,7 +16,7 @@ let
   parts = lib.splitString ''"%s"'' template;
   values =
     map builtins.toJSON [
-      "5.3.0"
+      soupault.version
       "site"
       "build"
     ]

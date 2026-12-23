@@ -1,5 +1,6 @@
 {
   lib,
+  pkgs,
   runCommand,
   soupault,
   stdenvNoCC,
@@ -14,8 +15,9 @@ lib.customisation.extendMkDerivation {
     let
       soupaultEval = lib.evalModules {
         modules = [
+          { _module.args.pkgs = lib.mkDefault pkgs; }
           (import ./module.nix soupault)
-          prev.config
+          (prev.config or { })
         ];
       };
       soupaultCfg = soupaultEval.config;
