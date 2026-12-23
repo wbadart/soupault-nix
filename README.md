@@ -16,28 +16,54 @@ buildSoupaultSite {
 ```
 
 <details>
-<summary>With Flakes</summary>
+<summary>With `npins`<summary>
 
-<p>Roughly:</p>
+```shell
+npins add github wbadart soupault-nix --branch main
+```
 
 ```nix
-inputs.soupault-nix = {
-  url = "github:wbadart/soupault-nix";
-  flake = false;
-};
+let
+  inherit (import ./npins) soupault-nix;
+  inherit (import soupault-nix { }) buildSoupaultSite;
+in
+buildSoupaultSite {
+  name = "my-site";
+  src = ./.;
+  # config = { ... };
+}
+```
 
-outputs =
-  let
-    inherit (import inputs.soupault-nix { inherit pkgs; }) buildSoupaultSite;
-  in
-  {
-    packages.${system}.my-site = buildSoupaultSite {
-      name = "my-site";
-      src = ./.;
-      config = {
+Same idea for `niv`.
+
+</details>
+
+<details>
+<summary>With Flakes</summary>
+
+Roughly:
+
+```nix
+{
+  inputs.soupault-nix = {
+    url = "github:wbadart/soupault-nix";
+    flake = false;
+  };
+
+  outputs =
+    let
+      inherit
+        (import inputs.soupault-nix { inherit pkgs; })
+        buildSoupaultSite;
+    in
+    {
+      packages.${system}.my-site = buildSoupaultSite {
+        name = "my-site";
+        src = ./.;
+        # config = { };
       };
     };
-  }
+}
 ```
 
 </details>
