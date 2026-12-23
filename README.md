@@ -95,8 +95,7 @@ buildSoupaultSite {
 }
 ```
 
-See [`./docs/`](/docs) (esp. [`./docs/package.nix`](/docs/package.nix)) for a working
-example.
+See [`./docs/package.nix`](/docs/package.nix) for a working example.
 
 [blog]: https://willbadart.com/posts/2025-11-05-astro/
 [config]: https://soupault.net/reference-manual/#basic-configuration
