@@ -51,6 +51,7 @@ Roughly:
   };
 
   outputs =
+    inputs:
     let
       inherit
         (import inputs.soupault-nix { inherit pkgs; })
