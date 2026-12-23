@@ -30,7 +30,7 @@ buildSoupaultSite {
     widgets.absolute = {
       widget = "absolute_links";
       prefix = "https://github.com/wbadart/soupault-nix/tree/main";
-      exclude_target_regex = "^/soupault-nix/";
+      exclude_target_regex = "^(https://|/soupault-nix/)";
     };
     widgets.highlight = {
       widget = "preprocess_element";
