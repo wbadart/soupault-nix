@@ -78,7 +78,7 @@ have [kept me off][blog] Soupault in the past:
 The `config` argument to `buildSoupaultSite` is a module (see [the options
 reference][opts] and the [_"Basic configuration"_ section][config] of the Soupault
 manual). This means that besides being a real program with the full power of the [Nix
-expression language] behind it, your site config can be decomposed into specific areas of
+expression language][nix expression language] behind it, your site config can be decomposed into specific areas of
 concern, and tap directly into nixpkgs as needed, e.g.:
 
 ```nix
