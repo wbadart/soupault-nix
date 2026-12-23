@@ -28,6 +28,7 @@ buildSoupaultSite (self: {
     widgets.absolute = {
       widget = "absolute_links";
       prefix = "https://github.com/wbadart/soupault-nix/tree/main";
+      exclude_target_regex = "^/(options/)?$";
     };
   };
 })
