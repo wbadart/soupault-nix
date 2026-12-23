@@ -42,8 +42,8 @@ outputs =
 
 </details>
 
-I made this because Nix, and specifically [Nix modules], nullify two pain points that have
-[kept me off][blog] Soupault in the past:
+I made this because Nix, and specifically [Nix modules], nullify the two pain points that
+have [kept me off][blog] Soupault in the past:
 
 1. the (non-)programmability/modularity of TOML, and
 1. wrangling the external programs Soupault is designed to orchestrate.
