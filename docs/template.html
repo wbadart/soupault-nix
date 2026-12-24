@@ -5,14 +5,14 @@
   <title>soupault-nix</title>
   <link rel="stylesheet" href="/soupault-nix/highlight.css" />
   <style>
+    body {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+    }
     @media (max-width: 600px) {
       body {
         grid-template-columns: minmax(0, 1fr);
       }
-    }
-    body {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
     }
     pre {
       overflow-x: auto;
