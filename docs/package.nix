@@ -17,6 +17,7 @@ buildSoupaultSite {
     mkdir "$out"
     cp ${../README.md} "$out/index.md"
     cp ${optionsDoc.optionsCommonMark} "$out/options.md"
+    cp ${./style.css} "$out"
     ${pygments} -S default -f html > "$out/highlight.css"
   '';
   config = {
