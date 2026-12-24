@@ -8,7 +8,8 @@ pkgs.mkShellNoCC {
   packages = with pkgs; [
     just
     npins
-    python3
+    python314
+    python314Packages.watchfiles
     soupault
   ];
 }
