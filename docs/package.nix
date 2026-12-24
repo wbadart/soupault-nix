@@ -31,6 +31,14 @@ buildSoupaultSite {
       selector = ''*[class^="language-"]'';
       command = ''${pygments} -f html -O nowrap -l "''${ATTR_CLASS#language-}"'';
     };
-    widgets.relativize.widget = "relative_links";
+    widgets.relativize = {
+      after = "absolutize";
+      widget = "relative_links";
+    };
+    widgets.absolutize = {
+      widget = "absolute_links";
+      only_target_regex = "^\./";
+      prefix = "https://github.com/wbadart/soupault-nix/tree/main";
+    };
   };
 }

@@ -24,8 +24,11 @@ npins add github wbadart soupault-nix --branch main
 
 ```nix
 let
-  inherit (import ./npins) soupault-nix;
-  inherit (import soupault-nix { }) buildSoupaultSite;
+  sources = import ./npins;
+  pkgs = import sources.nixpkgs { };
+  inherit
+    (import sources.soupault-nix { inherit pkgs; })
+    buildSoupaultSite;
 in
 buildSoupaultSite {
   name = "my-site";
@@ -34,7 +37,8 @@ buildSoupaultSite {
 }
 ```
 
-Same idea for `niv`.
+Same idea for `niv`. You can pass an empty attrset to `soupault-nix`, and it will use its
+own default nixpkgs (see [`./default.nix`](./default.nix)).
 
 </details>
 
@@ -99,7 +103,7 @@ See [`./docs/package.nix`][docs/package] for a working example.
 
 [blog]: https://willbadart.com/posts/2025-11-05-astro/
 [config]: https://soupault.net/reference-manual/#basic-configuration
-[docs/package]: https://github.com/wbadart/soupault-nix/tree/main/docs/package.nix
+[docs/package]: ./docs/package.nix
 [nix]: https://nixos.org/
 [nix expression language]: https://nix.dev/manual/nix/2.35/language/index.html
 [nix modules]: https://nix.dev/tutorials/module-system/
