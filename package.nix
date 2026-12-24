@@ -14,7 +14,8 @@ in
   };
   fmt = treefmt-nix.mkWrapper pkgs {
     programs.just.enable = true;
-    programs.nixfmt.enable = true;
     programs.mdformat.enable = true;
+    programs.nixfmt.enable = true;
+    programs.oxfmt.enable = true;
   };
 }

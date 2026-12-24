@@ -1,0 +1,31 @@
+body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+}
+@media (max-width: 600px) {
+  body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+pre {
+  overflow-x: auto;
+}
+
+main {
+  overflow-wrap: break-word;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+nav ul {
+  list-style-position: inside;
+  margin-top: 0;
+  padding-left: 0;
+}
+
+code:not(pre > code) {
+  white-space: nowrap;
+}
