@@ -7,8 +7,14 @@
   <style>
     body {
       display: grid;
-      grid-template-columns: 1fr 3fr;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
       gap: 1rem;
+    }
+    pre {
+      overflow-x: auto;
+    }
+    main {
+      overflow-wrap: break-word;
     }
     @media (max-width: 600px) {
       body {
