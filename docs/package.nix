@@ -26,15 +26,11 @@ buildSoupaultSite {
       default_template_file = ./template.html;
       markdown_smart_punctuation = false;
     };
-    widgets.absolute = {
-      widget = "absolute_links";
-      prefix = "https://github.com/wbadart/soupault-nix/tree/main";
-      exclude_target_regex = "^(https://|/soupault-nix/)";
-    };
     widgets.highlight = {
       widget = "preprocess_element";
       selector = ''*[class^="language-"]'';
       command = ''${pygments} -f html -O nowrap -l "''${ATTR_CLASS#language-}"'';
     };
+    widgets.relativize.widget = "relative_links";
   };
 }
