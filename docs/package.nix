@@ -7,9 +7,8 @@
   soupault,
 }:
 let
-  options = nixosOptionsDoc {
-    options = lib.evalModules { modules = [ (import ../src/module.nix soupault) ]; };
-  };
+  eval = lib.evalModules { modules = [ (import ../src/module.nix soupault) ]; };
+  optionsDoc = nixosOptionsDoc { options = lib.removeAttrs eval.options [ "_module" ]; };
   pygments = lib.getExe python314Packages.pygments;
 in
 buildSoupaultSite {
@@ -17,7 +16,7 @@ buildSoupaultSite {
   src = runCommand "soupault-nix-docs-source" { } ''
     mkdir "$out"
     cp ${../README.md} "$out/index.md"
-    cp ${options.optionsCommonMark} "$out/options.md"
+    cp ${optionsDoc.optionsCommonMark} "$out/options.md"
     ${pygments} -S default -f html > "$out/highlight.css"
   '';
   config = {
